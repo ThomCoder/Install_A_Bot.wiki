@@ -6,4 +6,5 @@ Available Arguments:
 * --interactive (-i): interactive mode requiring confirmation for segments of the install process  
 * --verify : sanity check for the config file syntax  
 * --dryrun (-d): run verification on the config file and also check for availability of local / remote resources  
+* --help (-h): show the available arguments
 
